@@ -1,8 +1,7 @@
 # A-Z of how to build a Dapp
 
 * beginner track
-* 3 parts
-* to get started, **download the pdf-s from this repository above ^^** or open the slides in the browser ([here](https://slides.com/ninabreznik/deck-11-13#/))
+* to get started, **download the pdf from this repository above ^^**
 
 
 ### You will learn:
@@ -11,6 +10,9 @@
 * how to interact with the contract (send and receive data from it)
 * how to connect it to the web app (frontend)
 
+### Get the GIST:
+* If you don't want to download the PDF - then copy the Remix command with the GIST here:
+remix.loadgist('add9633c2b0101f6fda0aadcfe350f60')
 
 ### Support:
 If you get stuck or if you have any question, ping us on our support chat ([here](https://gitter.im/ethereum/remix-workshop))
